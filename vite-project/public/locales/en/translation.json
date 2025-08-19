@@ -1,0 +1,18 @@
+{
+  "welcome": "Welcome to the Laundry App",
+  "home": "Home",
+  "service": "Service",
+  "aboutUs": "About Us",
+  "contactUs": "Contact Us",
+  "login": "Login",
+  "loginSubtitle": "Please enter your credentials to continue",
+  "username": "Username",
+  "password": "Password",
+  "forgetPassword": "Forgot Password?",
+  "loginButton": "Login",
+  "notMember": "Not a member?",
+  "signup": "Sign Up",
+  "rememberMe": "Remember Me",
+  "usernameError": "Please enter your username",
+  "passwordError": "Please enter your password"
+}

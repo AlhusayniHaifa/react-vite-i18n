@@ -1,0 +1,153 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body with full scrollable height */
+body {
+  min-height: 100%;
+  background-color: #FFEAEA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+}
+
+/* Main container */
+.login-container {
+  background-color: white;
+  border-radius: 10px;
+  width: 420px;         /* بدل 400px */
+  max-width: 80%;       /* بدل 90% */
+  padding: 1rem;      /* بدل 2rem */
+  margin-top: 100px;    /* ممكن تقللينها حسب الهيدر */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* إضافة ظل خفيف */
+}
+
+
+/* Header */
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.login-header h1 {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+.login-header p {
+  font-size: 1rem;
+  color: #777;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-size: 1rem;
+}
+.form-group input[type="text"],
+.form-group input[type="password"] {
+  background-color: rgb(232, 230, 230); /* هنا غيرنا الخلفية لأبيض */
+  color: black; /* نص أسود عشان يكون ظاهر */
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.form-group input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Password field */
+.password-field {
+  position: relative;
+}
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Options */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.remember-me {
+  display: flex;
+  align-items: center;
+}
+
+.remember-me input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+.remember-me label {
+  font-size: 0.9rem;
+  color: #666;
+}
+.forgot-password {
+  font-size: 0.9rem;
+  color: #4a90e2;
+  text-decoration: none;
+}
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+  padding: 0.8rem;
+  background: #4a90e2;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.login-button:hover {
+  background: #3a80d2;
+}
+.login-button:active {
+  transform: scale(0.98);
+}
+
+/* Register link */
+.register-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+.register-link a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Error messages */
+.error-message {
+  color: #e74c3c;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  display: none;
+}

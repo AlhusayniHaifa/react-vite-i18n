@@ -1,0 +1,18 @@
+{
+  "welcome": "مرحبًا بكم في تطبيق الغسيل",
+  "home": "الرئيسية",
+  "service": "الخدمات",
+  "aboutUs": "من نحن",
+  "contactUs": "تواصل معنا",
+  "login": "تسجيل الدخول",
+  "loginSubtitle": "يرجى إدخال بياناتك للمتابعة",
+  "username": "اسم المستخدم",
+  "password": "كلمة المرور",
+  "forgetPassword": "نسيت كلمة المرور؟",
+  "loginButton": "تسجيل الدخول",
+  "notMember": "لست عضوًا؟",
+  "signup": "إنشاء حساب",
+  "rememberMe": "تذكرني",
+  "usernameError": "يرجى إدخال اسم المستخدم",
+  "passwordError": "يرجى إدخال كلمة المرور"
+}
